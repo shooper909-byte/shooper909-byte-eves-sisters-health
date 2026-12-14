@@ -49,3 +49,12 @@ test("subscribe validates input", async () => {
   const bot = await fetch(BASE + "/api/subscribe", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ email: "a@b.co", company: "x" }) });
   assert.equal(bot.status, 200);
 });
+
+test("newsletter confirmation page", async () => {
+  const res = await fetch(BASE + "/newsletter/confirmed");
+  assert.equal(res.status, 200);
+  const html = await res.text();
+  assert.match(html, /<meta name="robots" content="noindex/);
+  const sm = await (await fetch(BASE + "/sitemap.xml")).text();
+  assert.ok(!sm.includes("/newsletter/confirmed"), "confirmation page must stay out of the sitemap");
+});

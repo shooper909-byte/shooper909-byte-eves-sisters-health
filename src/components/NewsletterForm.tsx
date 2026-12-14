@@ -22,7 +22,11 @@ export function NewsletterForm({ source, light = false, cta = "Join" }: { source
       const data = await res.json().catch(() => ({}));
       if (!res.ok) throw new Error(data.error || "Something went wrong. Please try again.");
       setState("done");
-      setMsg("You’re on the list. Watch your inbox for our next letter.");
+      setMsg(
+        data.pending
+          ? "Almost there. Check your inbox and tap the link to confirm your subscription."
+          : "You’re on the list. Watch your inbox for our next letter.",
+      );
       e.currentTarget?.reset();
     } catch (err) {
       setState("error");
