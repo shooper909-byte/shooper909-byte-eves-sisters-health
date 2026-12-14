@@ -58,3 +58,25 @@ test("newsletter confirmation page", async () => {
   const sm = await (await fetch(BASE + "/sitemap.xml")).text();
   assert.ok(!sm.includes("/newsletter/confirmed"), "confirmation page must stay out of the sitemap");
 });
+
+test("every guide topic has guides, and every guide link works", async () => {
+  const res = await fetch(BASE + "/guides");
+  assert.equal(res.status, 200);
+  const html = await res.text();
+  assert.ok(!/in the works/i.test(html), "no topic on /guides should be empty");
+  const slugs = [...new Set([...html.matchAll(/href="\/guides\/([a-z0-9-]+)"/g)].map((m) => m[1]))];
+  assert.ok(slugs.length >= 7, `expected at least 7 guides, found ${slugs.length}`);
+  const sm = await (await fetch(BASE + "/sitemap.xml")).text();
+  for (const s of slugs) {
+    const page = await fetch(BASE + "/guides/" + s);
+    assert.equal(page.status, 200, `/guides/${s}`);
+    const body = await page.text();
+    assert.ok(!/evevolutionwellness\.com/.test(body), `/guides/${s} must not link to the wellness site`);
+    assert.ok(!/\$\d{2,3}\/month/.test(body), `/guides/${s} must not show medication prices`);
+    for (const [, href] of body.matchAll(/href="(\/(?:guides|medications)\/[a-z0-9-]+)"/g)) {
+      const r = await fetch(BASE + href, { redirect: "manual" });
+      assert.equal(r.status, 200, `/guides/${s} links to ${href}`);
+    }
+    assert.ok(sm.includes(`https://evevolutionhealth.com/guides/${s}`), `/guides/${s} in sitemap`);
+  }
+});

@@ -22,6 +22,16 @@ export type Doc = {
 
 const root = path.join(process.cwd(), "content");
 
+// Reading time is calculated from the text (about 200 words a minute) so it
+// can't drift from the content the way a hand-entered number does.
+function readingMinutes(markdown: string): number {
+  const text = markdown
+    .replace(/\]\([^)]*\)/g, "]") // drop link URLs, keep link text
+    .replace(/[#*_>`|-]/g, " ");
+  const words = text.split(/\s+/).filter(Boolean).length;
+  return Math.max(1, Math.round(words / 200));
+}
+
 function load(dir: string): Doc[] {
   const full = path.join(root, dir);
   return fs
@@ -33,6 +43,7 @@ function load(dir: string): Doc[] {
         ...(data as Omit<Doc, "slug" | "html">),
         updated: data.updated instanceof Date ? data.updated.toISOString().slice(0, 10) : String(data.updated),
         slug: f.replace(/\.md$/, ""),
+        readMinutes: readingMinutes(content),
         html: marked.parse(content, { async: false }) as string,
       };
     })
