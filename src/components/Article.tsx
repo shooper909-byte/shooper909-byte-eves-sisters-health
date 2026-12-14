@@ -1,0 +1,95 @@
+import Link from "next/link";
+import type { Doc } from "@/lib/content";
+import { abs, site } from "@/lib/site";
+import { JsonLd } from "./JsonLd";
+import { NewsletterForm } from "./NewsletterForm";
+
+export function Article({
+  doc,
+  path,
+  crumbs,
+  eyebrow,
+  children,
+  footnote,
+}: {
+  doc: Doc;
+  path: string;
+  crumbs: { href: string; label: string };
+  eyebrow?: string;
+  children?: React.ReactNode;
+  footnote?: React.ReactNode;
+}) {
+  const updated = new Date(doc.updated + "T12:00:00Z");
+  return (
+    <article>
+      <JsonLd
+        data={{
+          "@context": "https://schema.org",
+          "@graph": [
+            {
+              "@type": ["Article", "MedicalWebPage"],
+              headline: doc.title,
+              description: doc.description,
+              url: abs(path),
+              mainEntityOfPage: abs(path),
+              dateModified: doc.updated,
+              image: abs(doc.image ?? site.ogImage),
+              author: { "@type": "Organization", name: `${site.name} editorial team`, url: site.url },
+              publisher: { "@id": `${site.url}/#org` },
+              inLanguage: "en-US",
+            },
+            {
+              "@type": "BreadcrumbList",
+              itemListElement: [
+                { "@type": "ListItem", position: 1, name: "Home", item: site.url },
+                { "@type": "ListItem", position: 2, name: crumbs.label, item: abs(crumbs.href) },
+                { "@type": "ListItem", position: 3, name: doc.title, item: abs(path) },
+              ],
+            },
+          ],
+        }}
+      />
+      <header className="article-hero">
+        <div className="wrap">
+          <nav className="crumbs" aria-label="Breadcrumb">
+            <Link href="/">Home</Link> / <Link href={crumbs.href}>{crumbs.label}</Link>
+          </nav>
+          {eyebrow && <span className="eyebrow">{eyebrow}</span>}
+          <h1 style={{ maxWidth: "22ch" }}>{doc.title}</h1>
+          <p className="lede" style={{ maxWidth: "60ch" }}>{doc.description}</p>
+          <div className="article-meta">
+            <span>By the Eve’s Sisters editorial team</span>
+            <span>Updated {updated.toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" })}</span>
+            {doc.readMinutes && <span>{doc.readMinutes} min read</span>}
+          </div>
+        </div>
+      </header>
+      <div className="wrap article-layout">
+        <div>
+          {children}
+          {doc.takeaways?.length ? (
+            <aside className="takeaways" aria-label="Key takeaways">
+              <h2>Key takeaways</h2>
+              <ul>{doc.takeaways.map((t) => <li key={t}>{t}</li>)}</ul>
+            </aside>
+          ) : null}
+          <div className="prose" dangerouslySetInnerHTML={{ __html: doc.html }} />
+          <div className="notice">
+            {footnote}
+            <p>
+              This page is general education, not medical advice. Talk with a licensed clinician about your own
+              health. Read our <Link href="/disclaimer">medical disclaimer</Link>.
+            </p>
+          </div>
+        </div>
+        <aside>
+          <div className="aside-box">
+            <span className="eyebrow">The newsletter</span>
+            <h2>Research worth knowing, questions worth asking</h2>
+            <NewsletterForm source={`article:${path}`} light />
+          </div>
+        </aside>
+      </div>
+    </article>
+  );
+}

@@ -1,0 +1,45 @@
+import fs from "node:fs";
+import path from "node:path";
+import matter from "gray-matter";
+import { marked } from "marked";
+
+export type Doc = {
+  slug: string;
+  title: string;
+  seoTitle?: string;
+  description: string;
+  topic?: string;
+  readMinutes?: number;
+  updated: string;
+  image?: string;
+  // medicine explainers
+  maker?: string;
+  form?: string;
+  status?: string;
+  html: string;
+  takeaways?: string[];
+};
+
+const root = path.join(process.cwd(), "content");
+
+function load(dir: string): Doc[] {
+  const full = path.join(root, dir);
+  return fs
+    .readdirSync(full)
+    .filter((f) => f.endsWith(".md"))
+    .map((f) => {
+      const { data, content } = matter(fs.readFileSync(path.join(full, f), "utf8"));
+      return {
+        ...(data as Omit<Doc, "slug" | "html">),
+        updated: data.updated instanceof Date ? data.updated.toISOString().slice(0, 10) : String(data.updated),
+        slug: f.replace(/\.md$/, ""),
+        html: marked.parse(content, { async: false }) as string,
+      };
+    })
+    .sort((a, b) => (a.title > b.title ? 1 : -1));
+}
+
+export const getGuides = () => load("guides");
+export const getGuide = (slug: string) => getGuides().find((g) => g.slug === slug);
+export const getMedications = () => load("medications");
+export const getMedication = (slug: string) => getMedications().find((m) => m.slug === slug);
