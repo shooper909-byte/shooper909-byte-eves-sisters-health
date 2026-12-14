@@ -1,0 +1,286 @@
+[
+ {
+  "source": "/services",
+  "destination": "https://evevolutionwellness.com/care"
+ },
+ {
+  "source": "/plans",
+  "destination": "https://evevolutionwellness.com/packages"
+ },
+ {
+  "source": "/early-access",
+  "destination": "/newsletter"
+ },
+ {
+  "source": "/telehealth-consent",
+  "destination": "https://evevolutionwellness.com/telehealth-consent"
+ },
+ {
+  "source": "/subscription-cancellation",
+  "destination": "https://evevolutionwellness.com/subscription-cancellation"
+ },
+ {
+  "source": "/hipaa-policy",
+  "destination": "https://evevolutionwellness.com/hipaa-policy"
+ },
+ {
+  "source": "/medications/semaglutide",
+  "destination": "https://evevolutionwellness.com/treatments/semaglutide"
+ },
+ {
+  "source": "/medications/tirzepatide",
+  "destination": "https://evevolutionwellness.com/treatments/tirzepatide"
+ },
+ {
+  "source": "/medications/mic-b12-lipostat",
+  "destination": "https://evevolutionwellness.com/treatments/mic-b12-lipostat"
+ },
+ {
+  "source": "/medications/ondansetron",
+  "destination": "https://evevolutionwellness.com/treatments/ondansetron"
+ },
+ {
+  "source": "/medications/biest",
+  "destination": "https://evevolutionwellness.com/treatments/biest"
+ },
+ {
+  "source": "/medications/biest-progesterone",
+  "destination": "https://evevolutionwellness.com/treatments/biest-progesterone"
+ },
+ {
+  "source": "/medications/dhea",
+  "destination": "https://evevolutionwellness.com/treatments/dhea"
+ },
+ {
+  "source": "/medications/estradiol",
+  "destination": "https://evevolutionwellness.com/treatments/estradiol"
+ },
+ {
+  "source": "/medications/estradiol-patch",
+  "destination": "https://evevolutionwellness.com/treatments/estradiol-patch"
+ },
+ {
+  "source": "/medications/estradiol-vaginal-insert",
+  "destination": "https://evevolutionwellness.com/treatments/estradiol-vaginal-insert"
+ },
+ {
+  "source": "/medications/progesterone-ir",
+  "destination": "https://evevolutionwellness.com/treatments/progesterone-ir"
+ },
+ {
+  "source": "/medications/liothyronine",
+  "destination": "https://evevolutionwellness.com/treatments/liothyronine"
+ },
+ {
+  "source": "/medications/t3-t4",
+  "destination": "https://evevolutionwellness.com/treatments/t3-t4"
+ },
+ {
+  "source": "/medications/estradiol-vaginal-cream",
+  "destination": "https://evevolutionwellness.com/treatments/estradiol-vaginal-cream"
+ },
+ {
+  "source": "/medications/progesterone-cream",
+  "destination": "https://evevolutionwellness.com/treatments/progesterone-cream"
+ },
+ {
+  "source": "/medications/tretinoin-cream",
+  "destination": "https://evevolutionwellness.com/treatments/tretinoin-cream"
+ },
+ {
+  "source": "/medications/tretinoin-gel",
+  "destination": "https://evevolutionwellness.com/treatments/tretinoin-gel"
+ },
+ {
+  "source": "/medications/tretinoin-foam",
+  "destination": "https://evevolutionwellness.com/treatments/tretinoin-foam"
+ },
+ {
+  "source": "/medications/cashmere-cream",
+  "destination": "https://evevolutionwellness.com/treatments/cashmere-cream"
+ },
+ {
+  "source": "/medications/ghk-cu-cream",
+  "destination": "https://evevolutionwellness.com/treatments/ghk-cu-cream"
+ },
+ {
+  "source": "/medications/tretinoin-hyaluronate",
+  "destination": "https://evevolutionwellness.com/treatments/tretinoin-hyaluronate"
+ },
+ {
+  "source": "/medications/tretinoin-niacinamide-aloe",
+  "destination": "https://evevolutionwellness.com/treatments/tretinoin-niacinamide-aloe"
+ },
+ {
+  "source": "/medications/tretinoin-clindamycin-niacinamide",
+  "destination": "https://evevolutionwellness.com/treatments/tretinoin-clindamycin-niacinamide"
+ },
+ {
+  "source": "/medications/estriol-ghk-cu-cream",
+  "destination": "https://evevolutionwellness.com/treatments/estriol-ghk-cu-cream"
+ },
+ {
+  "source": "/medications/azelaic-niacinamide",
+  "destination": "https://evevolutionwellness.com/treatments/azelaic-niacinamide"
+ },
+ {
+  "source": "/medications/azelaic-ivermectin-metronidazole",
+  "destination": "https://evevolutionwellness.com/treatments/azelaic-ivermectin-metronidazole"
+ },
+ {
+  "source": "/medications/niacinamide-ivermectin-metronidazole",
+  "destination": "https://evevolutionwellness.com/treatments/niacinamide-ivermectin-metronidazole"
+ },
+ {
+  "source": "/medications/finasteride",
+  "destination": "https://evevolutionwellness.com/treatments/finasteride"
+ },
+ {
+  "source": "/medications/minoxidil",
+  "destination": "https://evevolutionwellness.com/treatments/minoxidil"
+ },
+ {
+  "source": "/medications/finasteride-minoxidil",
+  "destination": "https://evevolutionwellness.com/treatments/finasteride-minoxidil"
+ },
+ {
+  "source": "/medications/dutasteride",
+  "destination": "https://evevolutionwellness.com/treatments/dutasteride"
+ },
+ {
+  "source": "/medications/biotin-finasteride-minoxidil",
+  "destination": "https://evevolutionwellness.com/treatments/biotin-finasteride-minoxidil"
+ },
+ {
+  "source": "/medications/topical-hair-solution",
+  "destination": "https://evevolutionwellness.com/treatments/topical-hair-solution"
+ },
+ {
+  "source": "/medications/topical-hair-spray-foam",
+  "destination": "https://evevolutionwellness.com/treatments/topical-hair-spray-foam"
+ },
+ {
+  "source": "/medications/sermorelin",
+  "destination": "https://evevolutionwellness.com/treatments/sermorelin"
+ },
+ {
+  "source": "/medications/nad-plus",
+  "destination": "https://evevolutionwellness.com/treatments/nad-plus"
+ },
+ {
+  "source": "/medications/nad-plus-nasal-spray",
+  "destination": "https://evevolutionwellness.com/treatments/nad-plus-nasal-spray"
+ },
+ {
+  "source": "/medications/glutathione",
+  "destination": "https://evevolutionwellness.com/treatments/glutathione"
+ },
+ {
+  "source": "/medications/methylene-blue",
+  "destination": "https://evevolutionwellness.com/treatments/methylene-blue"
+ },
+ {
+  "source": "/medications/pt-141",
+  "destination": "https://evevolutionwellness.com/treatments/pt-141"
+ },
+ {
+  "source": "/medications/sildenafil",
+  "destination": "https://evevolutionwellness.com/care/eves-secrets"
+ },
+ {
+  "source": "/medications/tadalafil",
+  "destination": "https://evevolutionwellness.com/care/eves-secrets"
+ },
+ {
+  "source": "/medications/fem-max-troche",
+  "destination": "https://evevolutionwellness.com/treatments/fem-max-troche"
+ },
+ {
+  "source": "/medications/olympus-troche",
+  "destination": "https://evevolutionwellness.com/treatments/olympus-troche"
+ },
+ {
+  "source": "/medications/arousal-cream",
+  "destination": "https://evevolutionwellness.com/care/eves-secrets"
+ },
+ {
+  "source": "/medications/estradiol-progesterone-cream",
+  "destination": "https://evevolutionwellness.com/treatments/estradiol-progesterone-cream"
+ },
+ {
+  "source": "/medications/estriol-vaginal-cream",
+  "destination": "https://evevolutionwellness.com/treatments/estriol-vaginal-cream"
+ },
+ {
+  "source": "/medications/estriol-face-cream",
+  "destination": "https://evevolutionwellness.com/treatments/estriol-face-cream"
+ },
+ {
+  "source": "/medications/ghk-cu-injection",
+  "destination": "https://evevolutionwellness.com/treatments/ghk-cu-injection"
+ },
+ {
+  "source": "/medications/sleepe",
+  "destination": "https://evevolutionwellness.com/treatments/sleepe"
+ },
+ {
+  "source": "/medications/lush-lox",
+  "destination": "https://evevolutionwellness.com/treatments/lush-lox"
+ },
+ {
+  "source": "/medications/low-dose-naltrexone",
+  "destination": "https://evevolutionwellness.com/treatments/low-dose-naltrexone"
+ },
+ {
+  "source": "/plans/glp1-semaglutide",
+  "destination": "https://evevolutionwellness.com/packages/glp1-semaglutide"
+ },
+ {
+  "source": "/plans/glp1-tirzepatide",
+  "destination": "https://evevolutionwellness.com/packages/glp1-tirzepatide"
+ },
+ {
+  "source": "/plans/mrs-jones-weight-hormones",
+  "destination": "https://evevolutionwellness.com/packages/mrs-jones-weight-hormones"
+ },
+ {
+  "source": "/plans/mrs-jones-tirzepatide",
+  "destination": "https://evevolutionwellness.com/packages/mrs-jones-tirzepatide"
+ },
+ {
+  "source": "/plans/mrs-golden-glow",
+  "destination": "https://evevolutionwellness.com/packages/mrs-golden-glow"
+ },
+ {
+  "source": "/plans/mrs-robinson-renewal",
+  "destination": "https://evevolutionwellness.com/packages/mrs-robinson-renewal"
+ },
+ {
+  "source": "/plans/perimenopause-starter",
+  "destination": "https://evevolutionwellness.com/packages/perimenopause-starter"
+ },
+ {
+  "source": "/plans/menopause-essentials",
+  "destination": "https://evevolutionwellness.com/packages/menopause-essentials"
+ },
+ {
+  "source": "/plans/eves-secret-spark",
+  "destination": "https://evevolutionwellness.com/packages/eves-secret-spark"
+ },
+ {
+  "source": "/plans/eves-secret-comfort",
+  "destination": "https://evevolutionwellness.com/packages/eves-secret-comfort"
+ },
+ {
+  "source": "/plans/eves-secret-intimacy",
+  "destination": "https://evevolutionwellness.com/packages/eves-secret-intimacy"
+ },
+ {
+  "source": "/plans/know-your-numbers",
+  "destination": "https://evevolutionwellness.com/packages/know-your-numbers"
+ },
+ {
+  "source": "/plans/elite-total-evolution",
+  "destination": "https://evevolutionwellness.com/packages/elite-total-evolution"
+ }
+]

@@ -1,0 +1,91 @@
+old_path,action,destination,notes
+/,KEEP,,Home (rebuilt as education/lifestyle hub)
+/services,301,https://evevolutionwellness.com/care,Clinical services overview
+/gender-affirming-care,DECIDE,,899 words of coming-soon content: keep as education article or 301 to .wellness when service launches – DECISION
+/resources,KEEP,,Keep; becomes resource library
+/guides,KEEP,,Guides hub
+/medications,301,https://evevolutionwellness.com/care,Medication catalog
+/plans,301,https://evevolutionwellness.com/packages,Plans/pricing
+/about,KEEP,,Keep; rewrite for media/education brand
+/contact,KEEP,,Keep
+/early-access,301-internal,/newsletter,Thin page -> new newsletter signup (internal)
+/faq,KEEP,,Keep; drop clinical/billing FAQs
+/privacy-policy,KEEP,,Keep; rewrite for content+commerce site
+/terms-of-service,KEEP,,Keep; rewrite for content+commerce site
+/telehealth-consent,301,https://evevolutionwellness.com/telehealth-consent,Clinical legal
+/subscription-cancellation,301,https://evevolutionwellness.com/subscription-cancellation,Clinical legal
+/hipaa-policy,301,https://evevolutionwellness.com/hipaa-policy,Clinical legal
+/disclaimer,KEEP,,Keep (education disclaimer)
+/guides/perimenopause-weight-gain,KEEP,,"TOP SEO PAGE – keep URL, expand"
+/guides/online-hrt-cost,KEEP,,"TOP SEO PAGE – keep URL, expand"
+/guides/tirzepatide-vs-semaglutide-for-women,KEEP,,"Keep URL, expand; neutral education"
+/medications/semaglutide,301,https://evevolutionwellness.com/treatments/semaglutide,Exact match
+/medications/tirzepatide,301,https://evevolutionwellness.com/treatments/tirzepatide,Exact match
+/medications/mic-b12-lipostat,301,https://evevolutionwellness.com/treatments/mic-b12-lipostat,Exact match
+/medications/ondansetron,301,https://evevolutionwellness.com/treatments/ondansetron,Exact match
+/medications/biest,301,https://evevolutionwellness.com/treatments/biest,Exact match
+/medications/biest-progesterone,301,https://evevolutionwellness.com/treatments/biest-progesterone,Exact match
+/medications/dhea,301,https://evevolutionwellness.com/treatments/dhea,Exact match
+/medications/estradiol,301,https://evevolutionwellness.com/treatments/estradiol,Exact match
+/medications/estradiol-patch,301,https://evevolutionwellness.com/treatments/estradiol-patch,Exact match
+/medications/estradiol-vaginal-insert,301,https://evevolutionwellness.com/treatments/estradiol-vaginal-insert,Exact match
+/medications/progesterone-ir,301,https://evevolutionwellness.com/treatments/progesterone-ir,Exact match
+/medications/liothyronine,301,https://evevolutionwellness.com/treatments/liothyronine,Exact match
+/medications/t3-t4,301,https://evevolutionwellness.com/treatments/t3-t4,Exact match
+/medications/estradiol-vaginal-cream,301,https://evevolutionwellness.com/treatments/estradiol-vaginal-cream,Exact match
+/medications/progesterone-cream,301,https://evevolutionwellness.com/treatments/progesterone-cream,Exact match
+/medications/tretinoin-cream,301,https://evevolutionwellness.com/treatments/tretinoin-cream,Exact match
+/medications/tretinoin-gel,301,https://evevolutionwellness.com/treatments/tretinoin-gel,Exact match
+/medications/tretinoin-foam,301,https://evevolutionwellness.com/treatments/tretinoin-foam,Exact match
+/medications/cashmere-cream,301,https://evevolutionwellness.com/treatments/cashmere-cream,Exact match
+/medications/ghk-cu-cream,301,https://evevolutionwellness.com/treatments/ghk-cu-cream,Exact match
+/medications/tretinoin-hyaluronate,301,https://evevolutionwellness.com/treatments/tretinoin-hyaluronate,Exact match
+/medications/tretinoin-niacinamide-aloe,301,https://evevolutionwellness.com/treatments/tretinoin-niacinamide-aloe,Exact match
+/medications/tretinoin-clindamycin-niacinamide,301,https://evevolutionwellness.com/treatments/tretinoin-clindamycin-niacinamide,Exact match
+/medications/estriol-ghk-cu-cream,301,https://evevolutionwellness.com/treatments/estriol-ghk-cu-cream,Exact match
+/medications/azelaic-niacinamide,301,https://evevolutionwellness.com/treatments/azelaic-niacinamide,Exact match
+/medications/azelaic-ivermectin-metronidazole,301,https://evevolutionwellness.com/treatments/azelaic-ivermectin-metronidazole,Exact match
+/medications/niacinamide-ivermectin-metronidazole,301,https://evevolutionwellness.com/treatments/niacinamide-ivermectin-metronidazole,Exact match
+/medications/finasteride,301,https://evevolutionwellness.com/treatments/finasteride,Exact match
+/medications/minoxidil,301,https://evevolutionwellness.com/treatments/minoxidil,Exact match
+/medications/finasteride-minoxidil,301,https://evevolutionwellness.com/treatments/finasteride-minoxidil,Exact match
+/medications/dutasteride,301,https://evevolutionwellness.com/treatments/dutasteride,Exact match
+/medications/biotin-finasteride-minoxidil,301,https://evevolutionwellness.com/treatments/biotin-finasteride-minoxidil,Exact match
+/medications/topical-hair-solution,301,https://evevolutionwellness.com/treatments/topical-hair-solution,Exact match
+/medications/topical-hair-spray-foam,301,https://evevolutionwellness.com/treatments/topical-hair-spray-foam,Exact match
+/medications/sermorelin,301,https://evevolutionwellness.com/treatments/sermorelin,Exact match
+/medications/nad-plus,301,https://evevolutionwellness.com/treatments/nad-plus,Exact match
+/medications/nad-plus-nasal-spray,301,https://evevolutionwellness.com/treatments/nad-plus-nasal-spray,Exact match
+/medications/glutathione,301,https://evevolutionwellness.com/treatments/glutathione,Exact match
+/medications/methylene-blue,301,https://evevolutionwellness.com/treatments/methylene-blue,Exact match
+/medications/pt-141,301,https://evevolutionwellness.com/treatments/pt-141,Exact match
+/medications/sildenafil,301,https://evevolutionwellness.com/care/eves-secrets,Not on .wellness – nearest care pathway
+/medications/tadalafil,301,https://evevolutionwellness.com/care/eves-secrets,Not on .wellness – nearest care pathway
+/medications/fem-max-troche,301,https://evevolutionwellness.com/treatments/fem-max-troche,Exact match
+/medications/olympus-troche,301,https://evevolutionwellness.com/treatments/olympus-troche,Exact match
+/medications/arousal-cream,301,https://evevolutionwellness.com/care/eves-secrets,Not on .wellness – nearest care pathway
+/medications/estradiol-progesterone-cream,301,https://evevolutionwellness.com/treatments/estradiol-progesterone-cream,Exact match
+/medications/estriol-vaginal-cream,301,https://evevolutionwellness.com/treatments/estriol-vaginal-cream,Exact match
+/medications/estriol-face-cream,301,https://evevolutionwellness.com/treatments/estriol-face-cream,Exact match
+/medications/ghk-cu-injection,301,https://evevolutionwellness.com/treatments/ghk-cu-injection,Exact match
+/medications/sleepe,301,https://evevolutionwellness.com/treatments/sleepe,Exact match
+/medications/lush-lox,301,https://evevolutionwellness.com/treatments/lush-lox,Exact match
+/medications/low-dose-naltrexone,301,https://evevolutionwellness.com/treatments/low-dose-naltrexone,Exact match
+/medications/wegovy,DECIDE,https://evevolutionwellness.com/care/weight-management,"Brand-name drug explainer, not on .wellness: either 301 to weight-management pathway, or rewrite as neutral education guide on .health (/guides/wegovy) with no price/handoff"
+/medications/wegovy-oral,DECIDE,https://evevolutionwellness.com/care/weight-management,"Brand-name drug explainer, not on .wellness: either 301 to weight-management pathway, or rewrite as neutral education guide on .health (/guides/wegovy-oral) with no price/handoff"
+/medications/zepbound,DECIDE,https://evevolutionwellness.com/care/weight-management,"Brand-name drug explainer, not on .wellness: either 301 to weight-management pathway, or rewrite as neutral education guide on .health (/guides/zepbound) with no price/handoff"
+/medications/mounjaro,DECIDE,https://evevolutionwellness.com/care/weight-management,"Brand-name drug explainer, not on .wellness: either 301 to weight-management pathway, or rewrite as neutral education guide on .health (/guides/mounjaro) with no price/handoff"
+/medications/orforglipron,DECIDE,https://evevolutionwellness.com/care/weight-management,"Brand-name drug explainer, not on .wellness: either 301 to weight-management pathway, or rewrite as neutral education guide on .health (/guides/orforglipron) with no price/handoff"
+/plans/glp1-semaglutide,301,https://evevolutionwellness.com/packages/glp1-semaglutide,Exact match
+/plans/glp1-tirzepatide,301,https://evevolutionwellness.com/packages/glp1-tirzepatide,Exact match
+/plans/mrs-jones-weight-hormones,301,https://evevolutionwellness.com/packages/mrs-jones-weight-hormones,Exact match
+/plans/mrs-jones-tirzepatide,301,https://evevolutionwellness.com/packages/mrs-jones-tirzepatide,Exact match
+/plans/mrs-golden-glow,301,https://evevolutionwellness.com/packages/mrs-golden-glow,Exact match
+/plans/mrs-robinson-renewal,301,https://evevolutionwellness.com/packages/mrs-robinson-renewal,Exact match
+/plans/perimenopause-starter,301,https://evevolutionwellness.com/packages/perimenopause-starter,Exact match
+/plans/menopause-essentials,301,https://evevolutionwellness.com/packages/menopause-essentials,Exact match
+/plans/eves-secret-spark,301,https://evevolutionwellness.com/packages/eves-secret-spark,Exact match
+/plans/eves-secret-comfort,301,https://evevolutionwellness.com/packages/eves-secret-comfort,Exact match
+/plans/eves-secret-intimacy,301,https://evevolutionwellness.com/packages/eves-secret-intimacy,Exact match
+/plans/know-your-numbers,301,https://evevolutionwellness.com/packages/know-your-numbers,Exact match
+/plans/elite-total-evolution,301,https://evevolutionwellness.com/packages/elite-total-evolution,Exact match
