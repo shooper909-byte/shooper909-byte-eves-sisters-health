@@ -11,7 +11,7 @@ updated: 2026-12-14
 
 ## What it is
 
-Wegovy is the brand-name, FDA-approved form of semaglutide, a GLP-1 receptor agonist made by Novo Nordisk. It is approved for chronic weight management in adults with obesity, or overweight with at least one weight-related health condition, alongside a reduced-calorie diet and more physical activity.
+Wegovy is the brand-name, FDA-approved form of [semaglutide](https://evevolutionwellness.com/treatments/semaglutide), a GLP-1 receptor agonist made by Novo Nordisk. It is approved for chronic weight management in adults with obesity, or overweight with at least one weight-related health condition, alongside a reduced-calorie diet and more physical activity.
 
 ## How it’s used
 

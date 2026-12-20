@@ -69,7 +69,7 @@ Screening usually means a **DXA scan**: a quick, painless, low-radiation X-ray o
 
 ### If you have low bone density
 
-Several effective medicines lower fracture risk, including bisphosphonates and others your clinician may discuss. Menopause hormone therapy also prevents bone loss and fractures. The Menopause Society notes that for women under 60, or within 10 years of menopause, without reasons to avoid it, the benefits generally outweigh the risks for treating symptoms and preventing bone loss ([2022 hormone therapy statement](https://doi.org/10.1097/GME.0000000000002028)). Starting hormone therapy later in life carries more risk, so it isn't started just to protect the heart.
+Several effective medicines lower fracture risk, including bisphosphonates and others your clinician may discuss. [Menopause hormone therapy](https://evevolutionwellness.com/care/hormones-menopause) also prevents bone loss and fractures. The Menopause Society notes that for women under 60, or within 10 years of menopause, without reasons to avoid it, the benefits generally outweigh the risks for treating symptoms and preventing bone loss ([2022 hormone therapy statement](https://doi.org/10.1097/GME.0000000000002028)). Starting hormone therapy later in life carries more risk, so it isn't started just to protect the heart.
 
 ## Habits that protect both
 

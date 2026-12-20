@@ -41,7 +41,7 @@ These are the basics dermatologists usually start with. None needs a prescriptio
 1. **Sunscreen every day.** A broad-spectrum SPF 30 or higher on the face, neck and hands, even on cloudy days. This is the single most protective habit for aging skin.
 2. **A gentle cleanser and a moisturizer.** Look for fragrance-free products with ingredients such as ceramides, glycerin or hyaluronic acid. Apply moisturizer to damp skin.
 3. **Short, warm (not hot) showers.**
-4. **A retinoid at night.** Over-the-counter retinol or adapalene can improve fine lines and texture over months. Start two or three nights a week, because irritation is common at first. Prescription tretinoin is stronger. Retinoids aren't used during pregnancy.
+4. **A retinoid at night.** Over-the-counter retinol or adapalene can improve fine lines and texture over months. Start two or three nights a week, because irritation is common at first. Prescription tretinoin is stronger. Retinoids aren't used during pregnancy. Eve's Sisters' [skin and beauty care](https://evevolutionwellness.com/care/skin-beauty) covers clinician-guided skin treatment.
 5. **Not smoking**, and protecting sleep.
 
 ## What about hormone creams and hormone therapy?
@@ -68,7 +68,7 @@ Hair can thin around menopause for several reasons:
 - **Prescription options** such as oral minoxidil or spironolactone are sometimes used by dermatologists. They need medical supervision.
 - **Gentle hair care:** avoid tight hairstyles, high heat and harsh chemical treatments while hair is fragile.
 
-Supplements marketed for hair rarely help unless you are actually low in a nutrient. High-dose biotin can also interfere with some lab tests, including thyroid and heart tests, so tell your clinician if you take it.
+Supplements marketed for hair rarely help unless you are actually low in a nutrient. High-dose biotin can also interfere with some lab tests, including thyroid and heart tests, so tell your clinician if you take it. Eve's Sisters' [hair health care](https://evevolutionwellness.com/care/hair-health) covers clinician-guided options for thinning hair.
 
 ## When to get checked
 

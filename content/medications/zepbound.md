@@ -11,7 +11,7 @@ updated: 2026-12-14
 
 ## What it is
 
-Zepbound is the brand-name, FDA-approved form of tirzepatide, a dual GIP and GLP-1 receptor agonist made by Eli Lilly. It is approved for chronic weight management in adults with obesity, or overweight with at least one weight-related condition, alongside diet and physical activity, and for moderate-to-severe obstructive sleep apnea in adults with obesity.
+Zepbound is the brand-name, FDA-approved form of [tirzepatide](https://evevolutionwellness.com/treatments/tirzepatide), a dual GIP and GLP-1 receptor agonist made by Eli Lilly. It is approved for chronic weight management in adults with obesity, or overweight with at least one weight-related condition, alongside diet and physical activity, and for moderate-to-severe obstructive sleep apnea in adults with obesity.
 
 ## How it’s used
 

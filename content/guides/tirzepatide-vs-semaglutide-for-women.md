@@ -18,8 +18,8 @@ Tirzepatide and semaglutide are two of the most talked-about medicines for weigh
 
 Both medicines copy gut hormones that the body releases after eating. These hormones help regulate blood sugar, slow how fast the stomach empties and signal fullness to the brain.
 
-- **Semaglutide** acts on the **GLP-1** receptor.
-- **Tirzepatide** acts on both the **GLP-1** and **GIP** receptors.
+- **[Semaglutide](https://evevolutionwellness.com/treatments/semaglutide)** acts on the **GLP-1** receptor.
+- **[Tirzepatide](https://evevolutionwellness.com/treatments/tirzepatide)** acts on both the **GLP-1** and **GIP** receptors.
 
 Both are usually taken as a once-weekly injection. Oral forms exist for some formulations. The same active ingredient can be sold under different brand names for type 2 diabetes and for weight management, at different doses.
 

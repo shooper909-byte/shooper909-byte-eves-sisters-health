@@ -11,7 +11,7 @@ updated: 2026-12-14
 
 ## What it is
 
-Wegovy tablets are the brand-name, FDA-approved oral form of semaglutide, a GLP-1 receptor agonist made by Novo Nordisk, for chronic weight management alongside a reduced-calorie diet and more physical activity.
+Wegovy tablets are the brand-name, FDA-approved oral form of [semaglutide](https://evevolutionwellness.com/treatments/semaglutide), a GLP-1 receptor agonist made by Novo Nordisk, for chronic weight management alongside a reduced-calorie diet and more physical activity.
 
 ## How it’s used
 

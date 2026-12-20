@@ -86,7 +86,7 @@ Untreated sleep apnea strains the heart and is very treatable.
 - Could any of my current medicines be affecting my sleep?
 - Should I have a sleep study?
 
-Poor sleep also affects appetite and weight. Read [Perimenopause weight gain](/guides/perimenopause-weight-gain) for more on that connection.
+Poor sleep also affects appetite and weight. Read [Perimenopause weight gain](/guides/perimenopause-weight-gain) for more on that connection. For clinician-guided help with sleep, see Eve's Sisters' [rest and wellbeing care](https://evevolutionwellness.com/care/rest-wellbeing).
 
 ## Sources
 

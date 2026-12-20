@@ -12,7 +12,7 @@ takeaways:
   - "Ask what is included, who pays for labs and how cancellation works before you sign up."
 ---
 
-Online menopause care has made hormone therapy easier to get, especially if there are few menopause-trained clinicians near you. But services present their prices in very different ways, which makes them hard to compare. This guide explains what you are usually paying for, why prices vary, and what to ask before you sign up.
+Online menopause care has made hormone therapy easier to get, especially if there are few menopause-trained clinicians near you. But services present their prices in very different ways, which makes them hard to compare. This guide explains what you are usually paying for, why prices vary, and what to ask before you sign up. For Eve's Sisters' own care, see [hormones and menopause care](https://evevolutionwellness.com/care/hormones-menopause).
 
 ## First: is hormone therapy worth considering?
 

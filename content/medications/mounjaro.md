@@ -11,7 +11,7 @@ updated: 2026-12-14
 
 ## What it is
 
-Mounjaro is the brand-name form of tirzepatide made by Eli Lilly. It is FDA-approved to improve blood sugar in adults with type 2 diabetes, alongside diet and exercise. It is not FDA-approved for weight management; prescribing it for that purpose is off-label and is a clinician’s decision.
+Mounjaro is the brand-name form of [tirzepatide](https://evevolutionwellness.com/treatments/tirzepatide) made by Eli Lilly. It is FDA-approved to improve blood sugar in adults with type 2 diabetes, alongside diet and exercise. It is not FDA-approved for weight management; prescribing it for that purpose is off-label and is a clinician’s decision.
 
 ## How it’s used
 
