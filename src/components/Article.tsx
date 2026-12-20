@@ -20,6 +20,7 @@ export function Article({
   footnote?: React.ReactNode;
 }) {
   const updated = new Date(doc.updated + "T12:00:00Z");
+  const heroImage = doc.image ?? site.ogImage;
   return (
     <article>
       <JsonLd
@@ -51,17 +52,20 @@ export function Article({
       />
       <header className="article-hero">
         <div className="wrap">
-          <nav className="crumbs" aria-label="Breadcrumb">
-            <Link href="/">Home</Link> / <Link href={crumbs.href}>{crumbs.label}</Link>
-          </nav>
-          {eyebrow && <span className="eyebrow">{eyebrow}</span>}
-          <h1 style={{ maxWidth: "22ch" }}>{doc.title}</h1>
-          <p className="lede" style={{ maxWidth: "60ch" }}>{doc.description}</p>
-          <div className="article-meta">
-            <span>By the Eve’s Sisters editorial team</span>
-            <span>Updated {updated.toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" })}</span>
-            {doc.readMinutes && <span>{doc.readMinutes} min read</span>}
+          <div>
+            <nav className="crumbs" aria-label="Breadcrumb">
+              <Link href="/">Home</Link> / <Link href={crumbs.href}>{crumbs.label}</Link>
+            </nav>
+            {eyebrow && <span className="eyebrow">{eyebrow}</span>}
+            <h1 style={{ maxWidth: "22ch" }}>{doc.title}</h1>
+            <p className="lede" style={{ maxWidth: "60ch" }}>{doc.description}</p>
+            <div className="article-meta">
+              <span>By the Eve’s Sisters editorial team</span>
+              <span>Updated {updated.toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" })}</span>
+              {doc.readMinutes && <span>{doc.readMinutes} min read</span>}
+            </div>
           </div>
+          <img className="article-hero-img" src={heroImage} alt="" />
         </div>
       </header>
       <div className="wrap article-layout">
@@ -74,6 +78,12 @@ export function Article({
             </aside>
           ) : null}
           <div className="prose" dangerouslySetInnerHTML={{ __html: doc.html }} />
+          {doc.wellnessHref ? (
+            <aside className="treatment-callout">
+              <span className="eyebrow">Eve's Sisters care</span>
+              <a className="treatment-callout-link" href={doc.wellnessHref}>See this treatment at Eve's Sisters →</a>
+            </aside>
+          ) : null}
           <div className="notice">
             {footnote}
             <p>
@@ -82,7 +92,13 @@ export function Article({
             </p>
           </div>
         </div>
-        <aside>
+        <aside className="aside-stack">
+          {doc.wellnessHref ? (
+            <div className="aside-box aside-cta">
+              <span className="eyebrow">Eve's Sisters care</span>
+              <a className="treatment-callout-link" href={doc.wellnessHref}>See this treatment at Eve's Sisters →</a>
+            </div>
+          ) : null}
           <div className="aside-box">
             <span className="eyebrow">The newsletter</span>
             <h2>Research worth knowing, questions worth asking</h2>

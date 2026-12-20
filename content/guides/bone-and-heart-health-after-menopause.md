@@ -10,6 +10,7 @@ takeaways:
   - "Bone loss speeds up in the years around the final period."
   - "Bone density screening is recommended for all women 65 and older, and earlier for those at higher risk."
   - "Strength and weight-bearing exercise, not smoking, and enough calcium, vitamin D and protein protect both bones and heart."
+wellnessHref: https://evevolutionwellness.com/care/hormones-menopause
 ---
 
 Menopause isn't only about hot flashes. The years around your final period are also when your long-term risks for heart disease and weak bones begin to climb. The good news is that the midlife years are an ideal time to check where you stand and act early.

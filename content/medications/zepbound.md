@@ -7,6 +7,7 @@ form: "Multi-dose injection pen (KwikPen), once weekly"
 status: "FDA-approved for chronic weight management and obstructive sleep apnea in adults with obesity"
 topic: metabolism
 updated: 2026-12-14
+wellnessHref: https://evevolutionwellness.com/treatments/tirzepatide
 ---
 
 ## What it is

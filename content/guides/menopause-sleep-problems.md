@@ -10,6 +10,7 @@ takeaways:
   - "CBT for insomnia (CBT-I) is the recommended first treatment for long-term insomnia, and it works for women in midlife."
   - "If hot flashes wake you, treating them can improve sleep. Hormone and non-hormone options exist."
   - "Loud snoring, gasping or daytime sleepiness are reasons to ask about a sleep study."
+wellnessHref: https://evevolutionwellness.com/care/rest-wellbeing
 ---
 
 Trouble sleeping is one of the most common reasons women in their 40s and 50s talk to a clinician. Some women can't fall asleep. More often they fall asleep fine and then wake at 3 a.m., hot or wide awake, and can't drift off again. Sleep this broken is common, but you don't have to just put up with it.

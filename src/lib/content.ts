@@ -12,6 +12,7 @@ export type Doc = {
   readMinutes?: number;
   updated: string;
   image?: string;
+  wellnessHref?: string;
   // medicine explainers
   maker?: string;
   form?: string;

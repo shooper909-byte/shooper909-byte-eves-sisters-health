@@ -7,6 +7,7 @@ form: "Prefilled injection pen, once weekly"
 status: "FDA-approved for chronic weight management"
 topic: metabolism
 updated: 2026-12-14
+wellnessHref: https://evevolutionwellness.com/treatments/semaglutide
 ---
 
 ## What it is

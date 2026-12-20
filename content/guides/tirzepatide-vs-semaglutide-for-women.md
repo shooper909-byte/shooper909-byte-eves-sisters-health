@@ -10,6 +10,7 @@ takeaways:
   - "Both are started low and increased gradually; stomach and digestion side effects are the most common."
   - "Protecting muscle with strength training and protein matters, especially around menopause."
   - "Compounded versions are not the same as brand-name products and are not FDA-approved."
+wellnessHref: https://evevolutionwellness.com/treatments/tirzepatide
 ---
 
 Tirzepatide and semaglutide are two of the most talked-about medicines for weight management. They work in related but different ways, and choosing between them is a clinical decision that depends on your health, your goals and your coverage. This guide explains the differences in plain language.

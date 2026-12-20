@@ -7,6 +7,7 @@ form: "Injection pen, once weekly"
 status: "FDA-approved for type 2 diabetes; use for weight management is off-label"
 topic: metabolism
 updated: 2026-12-14
+wellnessHref: https://evevolutionwellness.com/treatments/tirzepatide
 ---
 
 ## What it is

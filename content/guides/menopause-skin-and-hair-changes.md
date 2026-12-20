@@ -10,6 +10,7 @@ takeaways:
   - "Retinoids have the strongest evidence of any non-prescription anti-aging ingredient."
   - "Hair thinning has several possible causes; a clinician can check iron, thyroid and other factors."
   - "Sudden hair loss, patches, or new facial hair are worth getting checked rather than waiting."
+wellnessHref: https://evevolutionwellness.com/care/skin-beauty
 ---
 
 Many women notice their skin and hair changing in their 40s and 50s: drier skin, more fine lines, a face that looks less full, or a ponytail that feels thinner. These changes are common, they have real biological causes, and there is a fair amount you can do about them.

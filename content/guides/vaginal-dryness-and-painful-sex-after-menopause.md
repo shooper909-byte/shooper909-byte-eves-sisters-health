@@ -10,6 +10,7 @@ takeaways:
   - "Vaginal moisturizers and lubricants are enough for many women with mild symptoms."
   - "Low-dose vaginal estrogen is effective for moderate to severe symptoms and acts mainly where it's applied."
   - "Pelvic floor physical therapy, open conversation and time for arousal can help too."
+wellnessHref: https://evevolutionwellness.com/treatments/estradiol-vaginal-cream
 ---
 
 Vaginal dryness, burning, and pain during sex are some of the most common changes after menopause, and some of the least talked about. Many women assume it's just part of getting older, or feel awkward bringing it up. It is a recognized medical condition, and it can usually be treated well.

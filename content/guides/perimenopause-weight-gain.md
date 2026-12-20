@@ -10,6 +10,7 @@ takeaways:
   - "Falling estrogen shifts fat toward the abdomen, which matters for heart health."
   - "Broken sleep and stress amplify hunger signals."
   - "Strength training, protein, fiber and sleep are the foundation clinicians start with."
+wellnessHref: https://evevolutionwellness.com/care/weight-management
 ---
 
 Many women notice their weight or shape changing in their 40s even when their routines haven't. Jeans fit differently around the waist, and the old ways of losing a few pounds stop working. This is common, it has real biological drivers, and it is a fair thing to raise with a clinician.
