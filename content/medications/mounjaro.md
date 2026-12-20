@@ -1,7 +1,7 @@
 ---
 title: "Mounjaro"
-seoTitle: "Mounjaro: what it is, how it’s used and cost"
-description: "Mounjaro is brand-name tirzepatide from Eli Lilly, approved for type 2 diabetes. What it is, how it’s used, off-label use and what affects its cost."
+seoTitle: "Mounjaro price: from $499/month self-pay on LillyDirect"
+description: "Mounjaro (tirzepatide for type 2 diabetes) self-pay price: from $499/month at every dose through LillyDirect; as little as $25 with commercial coverage and Lilly's savings card. Checked Dec 20, 2026."
 maker: "Eli Lilly"
 form: "Injection pen, once weekly"
 status: "FDA-approved for type 2 diabetes; use for weight management is off-label"
@@ -24,9 +24,9 @@ A once-weekly injection under the skin. The dose is increased gradually; a clini
 - Not for anyone with a personal or family history of medullary thyroid carcinoma (MTC) or Multiple Endocrine Neoplasia syndrome type 2 (MEN 2).
 - A clinician will review health history, current medications and possible side effects.
 
-## What affects the cost
+## What it costs
 
-The price of a brand-name medicine like Mounjaro depends on insurance coverage, whether a prior authorization is approved, the pharmacy, the dose and any manufacturer savings program you qualify for. Ask your clinician and pharmacist what you would actually pay before you start, and whether the price changes as the dose increases.
+Mounjaro's list price is $1,112.16 for a 28-day fill of four pens, at every dose. Through LillyDirect, Lilly's own pharmacy, self-pay starts at $499 a month at every strength from 2.5 mg to 15 mg. With commercial insurance that covers Mounjaro, Lilly's savings card can bring a fill to as little as $25; the current card terms end December 31, 2026. Mounjaro is approved for type 2 diabetes, not weight management — Lilly's weight-management brand of the same ingredient is Zepbound. Prices checked Dec 20, 2026; Lilly can change them.
 
 ## Questions to bring to a clinician
 

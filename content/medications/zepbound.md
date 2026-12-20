@@ -1,7 +1,7 @@
 ---
 title: "Zepbound KwikPen"
-seoTitle: "Zepbound KwikPen: what it is, how it’s used and cost"
-description: "Zepbound is brand-name tirzepatide from Eli Lilly, a once-weekly injection. What it is, how it’s used, who it is for and what affects its cost."
+seoTitle: "Zepbound price: $299–$449/month self-pay on LillyDirect, by dose"
+description: "Zepbound (tirzepatide) self-pay prices by dose: $299/month at 2.5 mg, $399 at 5 mg, $449 at 7.5–15 mg with on-time refills, through LillyDirect. Checked Dec 20, 2026."
 maker: "Eli Lilly"
 form: "Multi-dose injection pen (KwikPen), once weekly"
 status: "FDA-approved for chronic weight management and obstructive sleep apnea in adults with obesity"
@@ -24,9 +24,9 @@ A once-weekly injection under the skin from a KwikPen. The dose is increased gra
 - Not for anyone with a personal or family history of medullary thyroid carcinoma (MTC) or Multiple Endocrine Neoplasia syndrome type 2 (MEN 2).
 - A clinician will review health history, current medications (including birth control pills) and possible side effects.
 
-## What affects the cost
+## What it costs
 
-The price of a brand-name medicine like Zepbound depends on insurance coverage, whether a prior authorization is approved, the pharmacy, the dose and any manufacturer savings program you qualify for. Ask your clinician and pharmacist what you would actually pay before you start, and whether the price changes as the dose increases.
+Through LillyDirect, Lilly's own pharmacy, a 28-day supply (one KwikPen or four single-dose vials) costs $299 at 2.5 mg, $399 at 5 mg, and $449 at 7.5 mg, 10 mg, 12.5 mg and 15 mg when each refill is completed within 45 days of the last delivery. Refill later and the regular prices apply: $499 at 7.5 mg and $699 at 10 mg and above. With commercial insurance that covers Zepbound, Lilly's savings card can bring the pen to as little as $25 a month. Prices checked Dec 20, 2026; Lilly can change them.
 
 ## Questions to bring to a clinician
 

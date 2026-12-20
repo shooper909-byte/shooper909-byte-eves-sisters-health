@@ -1,7 +1,7 @@
 ---
 title: "Wegovy Oral"
-seoTitle: "Wegovy Oral: what it is, how it’s used and cost"
-description: "Wegovy tablets are brand-name oral semaglutide from Novo Nordisk, taken once a day. What they are, how they’re used and what affects their cost."
+seoTitle: "Wegovy pill price: $149–$299/month self-pay, by dose"
+description: "Wegovy pill (oral semaglutide) self-pay prices by dose: $149/month at 1.5 mg, $199 at 4 mg, $299 at 9 mg and 25 mg, through NovoCare. Checked Dec 20, 2026."
 maker: "Novo Nordisk"
 form: "Tablet, once daily"
 status: "FDA-approved for chronic weight management"
@@ -24,9 +24,9 @@ A tablet taken once a day, with specific timing around food and water that a cli
 - Not for anyone with a personal or family history of medullary thyroid carcinoma (MTC) or Multiple Endocrine Neoplasia syndrome type 2 (MEN 2).
 - A clinician will review health history, current medications and possible side effects.
 
-## What affects the cost
+## What it costs
 
-The price of a brand-name medicine like Wegovy Oral depends on insurance coverage, whether a prior authorization is approved, the pharmacy, the dose and any manufacturer savings program you qualify for. Ask your clinician and pharmacist what you would actually pay before you start, and whether the price changes as the dose increases.
+Through NovoCare, Novo Nordisk's own pharmacy, a bottle of 30 tablets costs $149 a month at 1.5 mg, $199 at 4 mg, and $299 at both 9 mg and 25 mg. With commercial insurance that covers the Wegovy pill, Novo's savings offer can bring it to as little as $25 a month. Self-pay spending does not count toward an insurance deductible. Prices checked Dec 20, 2026; Novo Nordisk can change them.
 
 ## Questions to bring to a clinician
 

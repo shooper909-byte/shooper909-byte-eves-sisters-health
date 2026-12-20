@@ -1,7 +1,7 @@
 ---
 title: "Wegovy"
-seoTitle: "Wegovy: what it is, how it’s used and cost"
-description: "Wegovy is brand-name semaglutide from Novo Nordisk, a once-weekly injection. What it is, how it’s used, who it is for and what affects its cost."
+seoTitle: "Wegovy price: $349/month self-pay through NovoCare ($199 to start)"
+description: "Wegovy (semaglutide pen) self-pay price: $349/month at every dose through NovoCare, $199/month for new patients' first two fills at the starting doses through Dec 31, 2026. Checked Dec 20, 2026."
 maker: "Novo Nordisk"
 form: "Prefilled injection pen, once weekly"
 status: "FDA-approved for chronic weight management"
@@ -24,9 +24,9 @@ A once-weekly injection under the skin from a prefilled pen. The dose is increas
 - Not for anyone with a personal or family history of medullary thyroid carcinoma (MTC) or Multiple Endocrine Neoplasia syndrome type 2 (MEN 2).
 - A clinician will review health history, current medications and possible side effects, which most often affect the stomach and digestion.
 
-## What affects the cost
+## What it costs
 
-The price of a brand-name medicine like Wegovy depends on insurance coverage, whether a prior authorization is approved, the pharmacy, the dose and any manufacturer savings program you qualify for. Ask your clinician and pharmacist what you would actually pay before you start, and whether the price changes as the dose increases.
+Through NovoCare, Novo Nordisk's own pharmacy, a box of four pens (28 days) costs $349 a month at every dose from 0.25 mg to 2.4 mg; the 7.2 mg Wegovy HD pen is $399. New patients pay $199 a month for their first two fills at 0.25 mg or 0.5 mg, for fills made by December 31, 2026, then $349. With commercial insurance that covers Wegovy, Novo's savings offer can bring it to as little as $25 a month. Self-pay spending does not count toward an insurance deductible. Prices checked Dec 20, 2026; Novo Nordisk can change them.
 
 ## Questions to bring to a clinician
 
