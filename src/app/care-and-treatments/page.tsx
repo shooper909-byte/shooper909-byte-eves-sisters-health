@@ -116,7 +116,15 @@ const groups: Group[] = [
   {
     heading: "Energy & vitality",
     hrefs: [{ label: "Energy & vitality", href: `${W}/care/energy-vitality` }],
-    treatments: [],
+    treatments: [
+      { label: "Liothyronine", slug: "liothyronine" },
+      { label: "T3/T4", slug: "t3-t4" },
+      { label: "NAD+", slug: "nad-plus" },
+      { label: "NAD+ nasal spray", slug: "nad-plus-nasal-spray" },
+      { label: "MIC-B12 Lipostat", slug: "mic-b12-lipostat" },
+      { label: "Methylene blue", slug: "methylene-blue" },
+      { label: "Low-dose naltrexone", slug: "low-dose-naltrexone" },
+    ],
   },
 ];
 
