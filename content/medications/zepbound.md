@@ -8,6 +8,7 @@ status: "FDA-approved for chronic weight management and obstructive sleep apnea 
 topic: metabolism
 updated: 2026-12-14
 wellnessHref: https://evevolutionwellness.com/treatments/tirzepatide
+image: /images/med-zepbound.webp
 ---
 
 ## What it is

@@ -8,6 +8,7 @@ status: "FDA-approved for type 2 diabetes; use for weight management is off-labe
 topic: metabolism
 updated: 2026-12-14
 wellnessHref: https://evevolutionwellness.com/treatments/tirzepatide
+image: /images/med-mounjaro.webp
 ---
 
 ## What it is

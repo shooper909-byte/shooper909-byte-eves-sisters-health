@@ -8,6 +8,7 @@ status: "FDA-approved for chronic weight management"
 topic: metabolism
 updated: 2026-12-14
 wellnessHref: https://evevolutionwellness.com/treatments/semaglutide
+image: /images/med-wegovy-oral.webp
 ---
 
 ## What it is

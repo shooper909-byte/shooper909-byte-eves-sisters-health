@@ -8,6 +8,7 @@ status: "Brand-name medication; ask a clinician about its approved uses"
 topic: metabolism
 updated: 2026-12-14
 wellnessHref: https://evevolutionwellness.com/care/weight-management
+image: /images/med-orforglipron.webp
 ---
 
 ## What it is
