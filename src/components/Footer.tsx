@@ -22,6 +22,7 @@ export function Footer() {
               <li><Link href="/medications">Medicine explainers</Link></li>
               <li><Link href="/gender-affirming-care">Gender-affirming care</Link></li>
               <li><Link href="/resources">Resources</Link></li>
+              <li><Link href="/care-and-treatments">Care &amp; treatments</Link></li>
               <li><Link href="/shop">Workbooks</Link></li>
             </ul>
           </div>

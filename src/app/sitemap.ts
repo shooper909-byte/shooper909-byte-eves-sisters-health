@@ -3,7 +3,7 @@ import { getGuides, getMedications } from "@/lib/content";
 import { abs } from "@/lib/site";
 
 const staticPaths = [
-  "/", "/guides", "/medications", "/gender-affirming-care", "/resources", "/shop", "/newsletter",
+  "/", "/guides", "/medications", "/gender-affirming-care", "/resources", "/care-and-treatments", "/shop", "/newsletter",
   "/about", "/contact", "/faq", "/disclaimer", "/privacy-policy", "/terms-of-service", "/affiliate-disclosure",
 ];
 

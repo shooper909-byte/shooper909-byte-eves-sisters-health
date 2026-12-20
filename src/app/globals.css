@@ -213,6 +213,9 @@ a.card:hover { transform: translateY(-3px); box-shadow: 0 14px 34px rgba(61,24,5
 @media (max-width: 980px) { .aside-stack { position: static; } }
 .aside-box { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; }
 .aside-box h2 { font-size: 1.3rem; }
+.aside-links { list-style: none; margin: 14px 0 0; padding: 0; display: grid; gap: 10px; }
+.aside-links a { color: var(--plum); font-weight: 600; text-decoration: none; }
+.aside-links a:hover { color: var(--plum-soft); text-decoration: underline; text-underline-offset: 3px; }
 .treatment-callout { background: linear-gradient(135deg, var(--plum-deep), var(--plum)); color: var(--ivory); border-radius: var(--radius); padding: 28px; margin-top: 40px; }
 .aside-box.aside-cta { background: linear-gradient(135deg, var(--plum-deep), var(--plum)); color: var(--ivory); border-color: transparent; padding: 24px; }
 .treatment-callout .eyebrow, .aside-cta .eyebrow { color: var(--champagne); }

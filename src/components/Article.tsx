@@ -100,6 +100,21 @@ export function Article({
             </div>
           ) : null}
           <div className="aside-box">
+            <span className="eyebrow">Explore care</span>
+            <h2>Explore Eve's Sisters care</h2>
+            <ul className="aside-links">
+              <li><a href="https://evevolutionwellness.com/care/weight-management">Weight management</a></li>
+              <li><a href="https://evevolutionwellness.com/care/hormones-menopause">Hormones &amp; menopause</a></li>
+              <li><a href="https://evevolutionwellness.com/care/skin-beauty">Skin &amp; beauty</a></li>
+              <li><a href="https://evevolutionwellness.com/care/hair-health">Hair health</a></li>
+              <li><a href="https://evevolutionwellness.com/care/peptides">Peptides</a></li>
+              <li><a href="https://evevolutionwellness.com/care/longevity-renewal">Longevity &amp; renewal</a></li>
+              <li><a href="https://evevolutionwellness.com/care/rest-wellbeing">Rest &amp; wellbeing</a></li>
+              <li><a href="https://evevolutionwellness.com/care/energy-vitality">Energy &amp; vitality</a></li>
+              <li><a href="https://evevolutionwellness.com/care/eves-secrets">Eve's Secrets</a></li>
+            </ul>
+          </div>
+          <div className="aside-box">
             <span className="eyebrow">The newsletter</span>
             <h2>Research worth knowing, questions worth asking</h2>
             <NewsletterForm source={`article:${path}`} light />
