@@ -58,7 +58,7 @@ Track waist size, strength and energy as well as the scale. When you're building
 
 **Hormone therapy.** Some women talk with a clinician about hormone therapy for symptoms such as hot flashes and broken sleep. It is the most effective treatment for those symptoms ([2022 hormone therapy statement](https://doi.org/10.1097/GME.0000000000002028)). It isn't prescribed as a weight treatment, but feeling better and sleeping better can make other changes easier. Our [online HRT cost guide](/guides/online-hrt-cost) explains how it's usually priced.
 
-**Weight-management medicines.** For women who meet medical criteria, usually based on BMI and conditions such as high blood pressure, prediabetes or sleep apnea, a clinician may discuss GLP-1-based medicines. Whether either option is appropriate depends on your health history, and only a licensed provider can decide. Our [tirzepatide vs semaglutide guide](/guides/tirzepatide-vs-semaglutide-for-women) explains how those medicines differ. See also Eve's Sisters' [weight management care](https://evevolutionwellness.com/care/weight-management).
+**Weight-management medicines.** For women who meet medical criteria, usually based on BMI and conditions such as high blood pressure, prediabetes or sleep apnea, a clinician may discuss GLP-1-based medicines. Whether either option is appropriate depends on your health history, and only a licensed provider can decide. Our [tirzepatide vs semaglutide guide](/guides/tirzepatide-vs-semaglutide-for-women) explains how those medicines differ. See also [Orforglipron (Foundayo) price](/medications/orforglipron) and Eve's Sisters' [weight management care](https://evevolutionwellness.com/care/weight-management).
 
 ## Questions to bring to a clinician
 

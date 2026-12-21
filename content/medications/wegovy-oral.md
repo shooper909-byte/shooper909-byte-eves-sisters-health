@@ -37,3 +37,5 @@ Through NovoCare, Novo Nordisk's own pharmacy, a bottle of 30 tablets costs $149
 - What will it cost me, with and without insurance?
 
 For how the two main GLP-1 ingredients differ, read [Tirzepatide vs semaglutide: what women should know](/guides/tirzepatide-vs-semaglutide-for-women).
+
+See also [Orforglipron (Foundayo) price](/medications/orforglipron).

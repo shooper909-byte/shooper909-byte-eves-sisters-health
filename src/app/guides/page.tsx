@@ -1,4 +1,5 @@
-import { getGuides } from "@/lib/content";
+import Link from "next/link";
+import { getGuides, getMedications } from "@/lib/content";
 import { topics } from "@/lib/site";
 import { pageMeta } from "@/lib/seo";
 import { GuideCard } from "@/components/GuideCard";
@@ -13,6 +14,7 @@ export const metadata = pageMeta({
 
 export default function GuidesPage() {
   const guides = getGuides();
+  const medications = getMedications();
   return (
     <>
       <section className="page-head">
@@ -42,6 +44,19 @@ export default function GuidesPage() {
               </div>
             );
           })}
+          <div id="medicine-explainers" style={{ marginBottom: 64, scrollMarginTop: 96 }}>
+            <h2>Medicine explainers</h2>
+            <p className="muted">Plain-language pages on brand-name medicines women often ask about, including cost.</p>
+            <ul>
+              {medications.map((m) => (
+                <li key={m.slug}>
+                  <Link href={`/medications/${m.slug}`}>
+                    {m.slug === "orforglipron" ? "Orforglipron (Foundayo) price" : m.title}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
           <div style={{ background: "var(--ivory)", borderRadius: 18, padding: 32 }}>
             <h2>Get new guides by email</h2>
             <NewsletterForm source="guides" light />
