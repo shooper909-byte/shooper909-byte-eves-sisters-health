@@ -3,9 +3,12 @@ import path from "node:path";
 import matter from "gray-matter";
 import { marked } from "marked";
 
+export type Faq = { q: string; a: string };
+
 export type Doc = {
   slug: string;
   title: string;
+  h1?: string;
   seoTitle?: string;
   description: string;
   topic?: string;
@@ -19,6 +22,9 @@ export type Doc = {
   status?: string;
   html: string;
   takeaways?: string[];
+  priceSummary?: string;
+  priceSummaryHtml?: string;
+  faqs?: Faq[];
 };
 
 const root = path.join(process.cwd(), "content");
@@ -46,6 +52,9 @@ function load(dir: string): Doc[] {
         slug: f.replace(/\.md$/, ""),
         readMinutes: readingMinutes(content),
         html: marked.parse(content, { async: false }) as string,
+        priceSummaryHtml: data.priceSummary
+          ? (marked.parse(String(data.priceSummary), { async: false }) as string)
+          : undefined,
       };
     })
     .sort((a, b) => (a.title > b.title ? 1 : -1));

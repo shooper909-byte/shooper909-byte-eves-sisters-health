@@ -37,3 +37,5 @@ Mounjaro's list price is $1,112.16 for a 28-day fill of four pens, at every dose
 - What will it cost me, with and without insurance?
 
 For how the two main GLP-1 ingredients differ, read [Tirzepatide vs semaglutide: what women should know](/guides/tirzepatide-vs-semaglutide-for-women).
+
+See also [Orforglipron (Foundayo) price](/medications/orforglipron).

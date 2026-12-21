@@ -29,7 +29,7 @@ export function Article({
           "@graph": [
             {
               "@type": ["Article", "MedicalWebPage"],
-              headline: doc.title,
+              headline: doc.h1 ?? doc.title,
               description: doc.description,
               url: abs(path),
               mainEntityOfPage: abs(path),
@@ -57,7 +57,10 @@ export function Article({
               <Link href="/">Home</Link> / <Link href={crumbs.href}>{crumbs.label}</Link>
             </nav>
             {eyebrow && <span className="eyebrow">{eyebrow}</span>}
-            <h1 style={{ maxWidth: "22ch" }}>{doc.title}</h1>
+            <h1 style={{ maxWidth: doc.h1 ? "28ch" : "22ch" }}>{doc.h1 ?? doc.title}</h1>
+            {doc.priceSummaryHtml ? (
+              <aside className="price-summary" aria-label="Price summary" dangerouslySetInnerHTML={{ __html: doc.priceSummaryHtml }} />
+            ) : null}
             <p className="lede" style={{ maxWidth: "60ch" }}>{doc.description}</p>
             <div className="article-meta">
               <span>By the Eve’s Sisters editorial team</span>
@@ -78,6 +81,28 @@ export function Article({
             </aside>
           ) : null}
           <div className="prose" dangerouslySetInnerHTML={{ __html: doc.html }} />
+          {doc.faqs?.length ? (
+            <section className="prose article-faq" aria-labelledby="article-faq-heading">
+              <JsonLd
+                data={{
+                  "@context": "https://schema.org",
+                  "@type": "FAQPage",
+                  mainEntity: doc.faqs.map((f) => ({
+                    "@type": "Question",
+                    name: f.q,
+                    acceptedAnswer: { "@type": "Answer", text: f.a },
+                  })),
+                }}
+              />
+              <h2 id="article-faq-heading">Frequently asked questions</h2>
+              {doc.faqs.map((f) => (
+                <div key={f.q}>
+                  <h3>{f.q}</h3>
+                  <p>{f.a}</p>
+                </div>
+              ))}
+            </section>
+          ) : null}
           {doc.wellnessHref ? (
             <aside className="treatment-callout">
               <span className="eyebrow">Eve's Sisters care</span>
