@@ -46,6 +46,11 @@ export default function Home() {
           <div className="grid grid-3">
             {guides.map((g) => <GuideCard key={g.slug} g={g} />)}
           </div>
+          <p className="muted" style={{ marginTop: 28 }}>
+            Comparing medicine costs? Our explainer on the{" "}
+            <Link href="/medications/orforglipron">orforglipron (Foundayo) price</Link> covers Lilly’s published
+            self-pay, insurance and Medicare figures, and the questions to ask before you start.
+          </p>
         </div>
       </section>
 
