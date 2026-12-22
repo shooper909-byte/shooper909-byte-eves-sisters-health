@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { site } from "@/lib/site";
+import { CookieSettingsButton } from "@/components/CookieSettingsButton";
 
 export function Footer() {
   return (
@@ -42,6 +43,7 @@ export function Footer() {
               <li><Link href="/privacy-policy">Privacy Policy</Link></li>
               <li><Link href="/terms-of-service">Terms of Service</Link></li>
               <li><Link href="/affiliate-disclosure">Affiliate disclosure</Link></li>
+              <li><CookieSettingsButton /></li>
             </ul>
           </div>
         </div>
