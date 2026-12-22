@@ -6,8 +6,8 @@ export const site = {
   description:
     "Evidence-led education for women at every stage: perimenopause, menopause, metabolism, skin, sleep and intimacy, explained clearly.",
   email: "info@evevolutionhealth.com",
-  phoneDisplay: "(877) EVE-VOLV (877-383-8658)",
-  phoneHref: "tel:18773838658",
+  phoneDisplay: "(866) 647-1279",
+  phoneHref: "tel:+18666471279",
   location: "Houston, Texas",
   logo: "/images/logo.png",
   ogImage: "/images/home-hero-women.webp",
