@@ -3,6 +3,7 @@ import type { Doc } from "@/lib/content";
 import { abs, site } from "@/lib/site";
 import { JsonLd } from "./JsonLd";
 import { NewsletterForm } from "./NewsletterForm";
+import { GuideEndCta } from "./GuideEndCta";
 
 export function Article({
   doc,
@@ -21,6 +22,15 @@ export function Article({
 }) {
   const updated = new Date(doc.updated + "T12:00:00Z");
   const heroImage = doc.image ?? site.ogImage;
+  const isGuide = path.startsWith("/guides/");
+  // The orforglipron price page shows its treatment callout near the top instead of after the FAQs.
+  const calloutAtTop = path === "/medications/orforglipron";
+  const treatmentCallout = doc.wellnessHref ? (
+    <aside className="treatment-callout">
+      <span className="eyebrow">Eve's Sisters care</span>
+      <a className="treatment-callout-link" href={doc.wellnessHref}>See this treatment at Eve's Sisters →</a>
+    </aside>
+  ) : null;
   return (
     <article>
       <JsonLd
@@ -73,6 +83,15 @@ export function Article({
       </header>
       <div className="wrap article-layout">
         <div>
+          {calloutAtTop && treatmentCallout ? (
+            <div className="treatment-callout-top">
+              {treatmentCallout}
+              <p className="treatment-callout-extra">
+                Prefer to prepare first? <Link href="/shop">Join the workbook waitlist</Link> or{" "}
+                <Link href="/newsletter">get the newsletter</Link>.
+              </p>
+            </div>
+          ) : null}
           {children}
           {doc.takeaways?.length ? (
             <aside className="takeaways" aria-label="Key takeaways">
@@ -103,12 +122,8 @@ export function Article({
               ))}
             </section>
           ) : null}
-          {doc.wellnessHref ? (
-            <aside className="treatment-callout">
-              <span className="eyebrow">Eve's Sisters care</span>
-              <a className="treatment-callout-link" href={doc.wellnessHref}>See this treatment at Eve's Sisters →</a>
-            </aside>
-          ) : null}
+          {!calloutAtTop && treatmentCallout}
+          {isGuide ? <GuideEndCta /> : null}
           <div className="notice">
             {footnote}
             <p>

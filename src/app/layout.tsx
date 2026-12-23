@@ -5,6 +5,7 @@ import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { JsonLd } from "@/components/JsonLd";
 import { GoogleAnalytics } from "@/components/GoogleAnalytics";
+import { CareSiteClickTracker } from "@/components/CareSiteClickTracker";
 import { CookieConsent } from "@/components/CookieConsent";
 import { abs, site } from "@/lib/site";
 import "./globals.css";
@@ -57,6 +58,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <Footer />
         <Analytics />
         <GoogleAnalytics />
+        <CareSiteClickTracker />
         <CookieConsent />
       </body>
     </html>

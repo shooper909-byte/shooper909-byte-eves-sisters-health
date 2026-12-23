@@ -3,8 +3,9 @@ import { pageMeta } from "@/lib/seo";
 import { SimplePage } from "@/components/SimplePage";
 
 export const metadata = pageMeta({
-  title: "About Eve’s Sisters",
-  description: "Eve’s Sisters is an independent women’s health education brand: clear, evidence-led information for every stage of a woman’s life.",
+  title: "About Us: Menopause & Hormone Health Guides for Women",
+  description:
+    "Eve’s Sisters publishes clear, evidence-led guides for women on perimenopause, menopause, hormone therapy costs, metabolism, sleep and healthy aging.",
   path: "/about",
 });
 
@@ -37,6 +38,9 @@ export default function About() {
         See our <Link href="/affiliate-disclosure">affiliate disclosure</Link>.
       </p>
       <p><Link href="/guides" className="btn btn-plum">Read the guides</Link></p>
+      <p className="small muted">
+        Looking for care options? See the <Link href="/care-and-treatments">Care &amp; treatments directory</Link>.
+      </p>
     </SimplePage>
   );
 }
