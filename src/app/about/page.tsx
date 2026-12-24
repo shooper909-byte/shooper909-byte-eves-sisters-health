@@ -3,7 +3,7 @@ import { pageMeta } from "@/lib/seo";
 import { SimplePage } from "@/components/SimplePage";
 
 export const metadata = pageMeta({
-  title: "About Us: Menopause & Hormone Health Guides for Women",
+  title: "About Eve’s Sisters: Menopause & GLP-1 Guides",
   description:
     "Eve’s Sisters publishes clear, evidence-led guides for women on perimenopause, menopause, hormone therapy costs, metabolism, sleep and healthy aging.",
   path: "/about",
