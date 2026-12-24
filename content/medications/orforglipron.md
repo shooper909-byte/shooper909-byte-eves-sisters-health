@@ -1,8 +1,8 @@
 ---
 title: "Orforglipron (Foundayo)"
 h1: "Orforglipron (Foundayo) Price: Cost by Dose"
-seoTitle: "Orforglipron Price (2026): Foundayo Cost by Dose"
-description: "Orforglipron (Foundayo) price: $149–$299/month self-pay by dose through LillyDirect, as low as $25/month with commercial insurance, $50 with eligible Medicare Part D. Checked Dec 19, 2026."
+seoTitle: "Orforglipron Price by Dose: $149–$299/Month"
+description: "Orforglipron (Foundayo) price by dose: $149/mo at 0.8 mg up to $299/mo at higher doses, LillyDirect self-pay; as low as $25/mo with insurance. Checked Dec 19, 2026."
 maker: "Eli Lilly"
 form: "Tablet, once daily"
 status: "Brand-name medication; ask a clinician about its approved uses"

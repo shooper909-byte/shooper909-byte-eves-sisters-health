@@ -57,6 +57,9 @@ export default function GuidesPage() {
               ))}
             </ul>
           </div>
+          <p className="small muted" style={{ marginBottom: 40 }}>
+            Looking for care options? See the <Link href="/care-and-treatments">Care &amp; treatments directory</Link>.
+          </p>
           <div style={{ background: "var(--ivory)", borderRadius: 18, padding: 32 }}>
             <h2>Get new guides by email</h2>
             <NewsletterForm source="guides" light />

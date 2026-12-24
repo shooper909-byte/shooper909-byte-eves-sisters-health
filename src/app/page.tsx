@@ -7,9 +7,9 @@ import { GuideCard } from "@/components/GuideCard";
 import { NewsletterForm } from "@/components/NewsletterForm";
 
 export const metadata = pageMeta({
-  title: "Eve’s Sisters — Women’s Health Education for Every Stage",
+  title: "Menopause, Perimenopause & GLP-1 Guides for Women | Eve’s Sisters",
   description:
-    "Evidence-led guides for women on perimenopause, menopause, hormone therapy costs, metabolism, skin, sleep and intimacy. Clear, independent, written for every stage.",
+    "Evidence-led guides for women on perimenopause, menopause, GLP-1 weight-loss medicines and costs, metabolism, skin, sleep and intimacy.",
   path: "/",
   absoluteTitle: true,
 });
@@ -111,6 +111,9 @@ export default function Home() {
               get more out of every visit with your clinician.
             </p>
             <Link href="/shop" className="btn btn-plum">See what’s coming</Link>
+            <p className="small muted" style={{ marginTop: 20 }}>
+              Looking for care options? See the <Link href="/care-and-treatments">Care &amp; treatments directory</Link>.
+            </p>
           </div>
         </div>
       </section>

@@ -1,6 +1,7 @@
 "use client";
 import { useState } from "react";
 import Link from "next/link";
+import { trackSignupSuccess } from "@/lib/analyticsEvents";
 
 type State = "idle" | "submitting" | "done" | "error";
 
@@ -21,6 +22,7 @@ export function NewsletterForm({ source, light = false, cta = "Join" }: { source
       });
       const data = await res.json().catch(() => ({}));
       if (!res.ok) throw new Error(data.error || "Something went wrong. Please try again.");
+      trackSignupSuccess(source);
       setState("done");
       setMsg(
         data.pending

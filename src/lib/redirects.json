@@ -12,6 +12,10 @@
   "destination": "/newsletter"
  },
  {
+  "source": "/care/longevity-healthspan",
+  "destination": "https://evevolutionwellness.com/care/longevity-renewal"
+ },
+ {
   "source": "/telehealth-consent",
   "destination": "https://evevolutionwellness.com/telehealth-consent"
  },
