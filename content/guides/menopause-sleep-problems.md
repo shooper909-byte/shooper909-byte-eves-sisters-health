@@ -47,7 +47,7 @@ CBT-I is offered by trained therapists, through some health plans, and through d
 
 If night sweats are what wake you, treating them is often the most direct route to better sleep.
 
-- **Menopause hormone therapy** is the most effective treatment for hot flashes and night sweats. For healthy women under 60, or within 10 years of their last period, The Menopause Society describes the balance of benefits and risks as generally favorable ([2022 hormone therapy statement](https://doi.org/10.1097/GME.0000000000002028)). Whether it's right for you depends on your personal and family history.
+- **Menopause hormone therapy** is the most effective treatment for hot flashes and night sweats. For healthy women under 60, or within 10 years of their last period, The Menopause Society describes the balance of benefits and risks as generally favorable ([2022 hormone therapy statement](https://doi.org/10.1097/GME.0000000000002028)). Whether it's right for you depends on your personal and family history. For more detail, read [Hot flashes and night sweats](/guides/hot-flashes-and-night-sweats).
 - **Non-hormone prescription options** with good evidence include some SSRI and SNRI antidepressants, gabapentin, fezolinetant and oxybutynin ([2023 nonhormone therapy statement](https://doi.org/10.1097/GME.0000000000002200)). Gabapentin taken at bedtime can be useful when night sweats are the main problem.
 - **Not recommended:** the same statement found that supplements and herbal remedies have not been shown to work reliably.
 
