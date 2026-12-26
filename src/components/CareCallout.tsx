@@ -4,7 +4,7 @@ import { HORMONE_WAITLIST_URL, WEIGHT_CARE_URL } from "@/lib/site";
 function calloutText(href: string) {
   if (href === HORMONE_WAITLIST_URL) {
     return {
-      eyebrow: "Hormone & menopause care · Opening soon",
+      eyebrow: "Hormone & menopause care · Not open yet",
       link: "Join the menopause care waitlist →",
       note: "Hormone care at Eve’s Sisters isn’t open yet. Leave your email and we’ll tell you when it is.",
     };
