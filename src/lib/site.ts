@@ -33,3 +33,11 @@ export const topics: Topic[] = [
 ];
 
 export const abs = (path: string) => (path === "/" ? site.url : `${site.url}${path}`);
+
+/** Care pages on the telehealth site that guides point to. */
+export const WEIGHT_CARE_URL = "https://evevolutionwellness.com/care/weight-management";
+/**
+ * Hormone care is not open yet, so every hormone link goes to its waitlist form.
+ * When the service opens, change this one constant and the wording in CareCallout.
+ */
+export const HORMONE_WAITLIST_URL = "https://evevolutionwellness.com/care/hormones-menopause#hrt-waitlist";

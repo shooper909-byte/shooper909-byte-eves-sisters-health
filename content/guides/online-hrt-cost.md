@@ -10,10 +10,10 @@ takeaways:
   - "Generic estradiol and progesterone are widely available, and insurance often covers them, even if the online visit isn't covered."
   - "Patches and some creams usually cost more than pills."
   - "Ask what is included, who pays for labs and how cancellation works before you sign up."
-wellnessHref: https://evevolutionwellness.com/care/hormones-menopause
+wellnessHref: https://evevolutionwellness.com/care/hormones-menopause#hrt-waitlist
 ---
 
-Online menopause care has made hormone therapy easier to get, especially if there are few menopause-trained clinicians near you. But services present their prices in very different ways, which makes them hard to compare. This guide explains what you are usually paying for, why prices vary, and what to ask before you sign up. For Eve's Sisters' own care, see [hormones and menopause care](https://evevolutionwellness.com/care/hormones-menopause).
+Online menopause care has made hormone therapy easier to get, especially if there are few menopause-trained clinicians near you. But services present their prices in very different ways, which makes them hard to compare. This guide explains what you are usually paying for, why prices vary, and what to ask before you sign up. Eve's Sisters' own hormone care isn't open yet. You can [join the waitlist](https://evevolutionwellness.com/care/hormones-menopause#hrt-waitlist) to hear when it is.
 
 ## First: is hormone therapy worth considering?
 

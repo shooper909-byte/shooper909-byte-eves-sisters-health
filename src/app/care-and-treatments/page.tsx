@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { pageMeta } from "@/lib/seo";
 import { SimplePage } from "@/components/SimplePage";
+import { HORMONE_WAITLIST_URL } from "@/lib/site";
 
 export const metadata = pageMeta({
   title: "Care & treatments at Eve’s Sisters",
@@ -13,6 +14,7 @@ const W = "https://evevolutionwellness.com";
 
 type Group = {
   heading: string;
+  waitlist?: string;
   hrefs: { label: string; href: string }[];
   treatments: { label: string; slug: string }[];
 };
@@ -32,6 +34,7 @@ const groups: Group[] = [
   },
   {
     heading: "Hormones & menopause",
+    waitlist: HORMONE_WAITLIST_URL,
     hrefs: [{ label: "Hormones & menopause", href: `${W}/care/hormones-menopause` }],
     treatments: [
       { label: "Bi-Est", slug: "biest" },
@@ -151,6 +154,11 @@ export default function CareAndTreatments() {
               </span>
             ))}
           </h2>
+          {g.waitlist && (
+            <p>
+              This service isn’t open yet. <a href={g.waitlist}>Join the waitlist</a> and we’ll email you when it is.
+            </p>
+          )}
           {g.treatments.length > 0 && (
             <ul>
               {g.treatments.map((t) => (

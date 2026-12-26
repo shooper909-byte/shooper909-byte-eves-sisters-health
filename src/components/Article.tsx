@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { Doc } from "@/lib/content";
-import { abs, site } from "@/lib/site";
+import { HORMONE_WAITLIST_URL, WEIGHT_CARE_URL, abs, site } from "@/lib/site";
+import { CareCallout } from "./CareCallout";
 import { JsonLd } from "./JsonLd";
 import { NewsletterForm } from "./NewsletterForm";
 import { GuideEndCta } from "./GuideEndCta";
@@ -26,11 +27,11 @@ export function Article({
   // The orforglipron price page shows its treatment callout near the top instead of after the FAQs.
   const calloutAtTop = path === "/medications/orforglipron";
   const treatmentCallout = doc.wellnessHref ? (
-    <aside className="treatment-callout">
-      <span className="eyebrow">Eve's Sisters care</span>
-      <a className="treatment-callout-link" href={doc.wellnessHref}>See this treatment at Eve's Sisters →</a>
-    </aside>
+    <CareCallout href={doc.wellnessHref} className="treatment-callout" />
   ) : null;
+  // Menopause guides whose main link is another care area still offer the hormone waitlist.
+  const alsoWaitlist =
+    isGuide && doc.topic !== "metabolism" && doc.wellnessHref !== HORMONE_WAITLIST_URL;
   return (
     <article>
       <JsonLd
@@ -123,6 +124,12 @@ export function Article({
             </section>
           ) : null}
           {!calloutAtTop && treatmentCallout}
+          {alsoWaitlist ? (
+            <p className="treatment-callout-extra">
+              Interested in hormone care? It isn’t open yet.{" "}
+              <a href={HORMONE_WAITLIST_URL}>Join the menopause care waitlist</a>.
+            </p>
+          ) : null}
           {isGuide ? <GuideEndCta /> : null}
           <div className="notice">
             {footnote}
@@ -134,17 +141,14 @@ export function Article({
         </div>
         <aside className="aside-stack">
           {doc.wellnessHref ? (
-            <div className="aside-box aside-cta">
-              <span className="eyebrow">Eve's Sisters care</span>
-              <a className="treatment-callout-link" href={doc.wellnessHref}>See this treatment at Eve's Sisters →</a>
-            </div>
+            <CareCallout href={doc.wellnessHref} className="aside-box aside-cta" />
           ) : null}
           <div className="aside-box">
             <span className="eyebrow">Explore care</span>
             <h2>Explore Eve's Sisters care</h2>
             <ul className="aside-links">
-              <li><a href="https://evevolutionwellness.com/care/weight-management">Weight management</a></li>
-              <li><a href="https://evevolutionwellness.com/care/hormones-menopause">Hormones &amp; menopause</a></li>
+              <li><a href={WEIGHT_CARE_URL}>Weight management</a></li>
+              <li><a href={HORMONE_WAITLIST_URL}>Hormones &amp; menopause (waitlist)</a></li>
               <li><a href="https://evevolutionwellness.com/care/skin-beauty">Skin &amp; beauty</a></li>
               <li><a href="https://evevolutionwellness.com/care/hair-health">Hair health</a></li>
               <li><a href="https://evevolutionwellness.com/care/peptides">Peptides</a></li>
