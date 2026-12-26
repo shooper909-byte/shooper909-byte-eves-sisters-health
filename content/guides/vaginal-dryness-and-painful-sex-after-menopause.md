@@ -10,7 +10,7 @@ takeaways:
   - "Vaginal moisturizers and lubricants are enough for many women with mild symptoms."
   - "Low-dose vaginal estrogen is effective for moderate to severe symptoms and acts mainly where it's applied."
   - "Pelvic floor physical therapy, open conversation and time for arousal can help too."
-wellnessHref: https://evevolutionwellness.com/treatments/estradiol-vaginal-cream
+wellnessHref: https://evevolutionwellness.com/care/hormones-menopause#hrt-waitlist
 ---
 
 Vaginal dryness, burning, and pain during sex are some of the most common changes after menopause, and some of the least talked about. Many women assume it's just part of getting older, or feel awkward bringing it up. It is a recognized medical condition, and it can usually be treated well.
@@ -51,7 +51,7 @@ If products sting, try fragrance-free options without warming agents or flavors.
 
 ### 3. Low-dose vaginal estrogen
 
-For moderate to severe symptoms, or when moisturizers and lubricants aren't enough, **low-dose vaginal estrogen** is very effective. It comes as an [estradiol vaginal cream](https://evevolutionwellness.com/treatments/estradiol-vaginal-cream), a small tablet or insert, or a soft ring that stays in place for three months. Because it's applied directly to the tissue at low doses, very little reaches the rest of the body.
+For moderate to severe symptoms, or when moisturizers and lubricants aren't enough, **low-dose vaginal estrogen** is very effective. It comes as an estradiol vaginal cream, a small tablet or insert, or a soft ring that stays in place for three months. Because it's applied directly to the tissue at low doses, very little reaches the rest of the body.
 
 The Menopause Society recommends low-dose vaginal estrogen for bothersome GSM not relieved by over-the-counter products, in women who don't need systemic hormone therapy for other reasons. It also notes that when low-dose vaginal estrogen is used, a progestogen to protect the uterine lining isn't needed ([2022 hormone therapy statement](https://doi.org/10.1097/GME.0000000000002028); [2020 GSM statement](https://doi.org/10.1097/GME.0000000000001609)). It can take several weeks to work fully, and symptoms often return if you stop.
 

@@ -10,7 +10,7 @@ takeaways:
   - "Bone loss speeds up in the years around the final period."
   - "Bone density screening is recommended for all women 65 and older, and earlier for those at higher risk."
   - "Strength and weight-bearing exercise, not smoking, and enough calcium, vitamin D and protein protect both bones and heart."
-wellnessHref: https://evevolutionwellness.com/care/hormones-menopause
+wellnessHref: https://evevolutionwellness.com/care/hormones-menopause#hrt-waitlist
 ---
 
 Menopause isn't only about hot flashes. The years around your final period are also when your long-term risks for heart disease and weak bones begin to climb. The good news is that the midlife years are an ideal time to check where you stand and act early.
@@ -70,7 +70,7 @@ Screening usually means a **DXA scan**: a quick, painless, low-radiation X-ray o
 
 ### If you have low bone density
 
-Several effective medicines lower fracture risk, including bisphosphonates and others your clinician may discuss. [Menopause hormone therapy](https://evevolutionwellness.com/care/hormones-menopause) also prevents bone loss and fractures. The Menopause Society notes that for women under 60, or within 10 years of menopause, without reasons to avoid it, the benefits generally outweigh the risks for treating symptoms and preventing bone loss ([2022 hormone therapy statement](https://doi.org/10.1097/GME.0000000000002028)). Starting hormone therapy later in life carries more risk, so it isn't started just to protect the heart.
+Several effective medicines lower fracture risk, including bisphosphonates and others your clinician may discuss. Menopause hormone therapy also prevents bone loss and fractures. The Menopause Society notes that for women under 60, or within 10 years of menopause, without reasons to avoid it, the benefits generally outweigh the risks for treating symptoms and preventing bone loss ([2022 hormone therapy statement](https://doi.org/10.1097/GME.0000000000002028)). Starting hormone therapy later in life carries more risk, so it isn't started just to protect the heart.
 
 ## Habits that protect both
 

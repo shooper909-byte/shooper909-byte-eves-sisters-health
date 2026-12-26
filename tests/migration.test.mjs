@@ -80,3 +80,17 @@ test("every guide topic has guides, and every guide link works", async () => {
     assert.ok(sm.includes(`https://evevolutionhealth.com/guides/${s}`), `/guides/${s} in sitemap`);
   }
 });
+
+test("menopause guides point to the hormone waitlist, not to a treatment that isn't open", async () => {
+  const waitlist = "https://evevolutionwellness.com/care/hormones-menopause#hrt-waitlist";
+  const dir = new URL("../content/guides/", import.meta.url);
+  for (const file of fs.readdirSync(dir)) {
+    const slug = file.replace(/\.md$/, "");
+    const metabolism = /^topic: metabolism$/m.test(fs.readFileSync(new URL(file, dir), "utf8"));
+    const html = await (await fetch(`${BASE}/guides/${slug}`)).text();
+    const article = html.slice(html.indexOf('class="prose"'), html.indexOf('class="aside-stack"'));
+    if (!metabolism) assert.ok(article.includes(`href="${waitlist}"`), `${slug} should offer the waitlist`);
+    assert.ok(!/href="https:\/\/evevolutionwellness\.com\/care\/hormones-menopause"/.test(html), `${slug} has a plain hormone link`);
+    assert.ok(!/treatments\/(estradiol|estriol|progesterone|biest|dhea)/.test(html), `${slug} links to a hormone treatment`);
+  }
+});
